@@ -4,4 +4,4 @@ I am a aspiring creative dev and engineer who is currently working on a visual n
 Currently, I am learning C++ and I am looking to collaborate on more indie game projects !
 
 
-Contact: ivoryskittiesandcupcakes@gmail.com
+Contact: inqivorynaomi@gmail.com
